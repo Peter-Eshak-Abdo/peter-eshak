@@ -8,6 +8,16 @@ updates:
     groups:
       minor-and-patch:
         update-types: [minor, patch]
+    ignore:
+      # typescript-eslint / eslint-config-next do not support TypeScript 7 yet.
+      - dependency-name: typescript
+        versions: [">= 7"]
+      # Keep @types/node aligned with Node 22 (CI runtime).
+      - dependency-name: "@types/node"
+        versions: [">= 23"]
+      # eslint-plugin-import / jsx-a11y / react still declare eslint <= 9 peer deps.
+      - dependency-name: eslint
+        versions: [">= 10"]
   - package-ecosystem: github-actions
     directory: /
     schedule:

@@ -1,0 +1,16 @@
+name: Suggestion / enhancement
+description: Suggest an improvement, content update, or accessibility enhancement.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What would you like to suggest?
+      description: Describe the improvement and why it would be helpful.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Additional context
+      description: Optional references, examples, or screenshots.
